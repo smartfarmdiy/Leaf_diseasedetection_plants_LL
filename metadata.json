@@ -1,0 +1,11 @@
+{
+  "name": "AI scan leaf plants disease",
+  "description": "AI-powered plant health analysis and nutrient deficiency detection for smart farming.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
